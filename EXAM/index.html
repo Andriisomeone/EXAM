@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dasteen Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <div class="logo">Dasteen<span>.blog</span></div>
+        <nav class="nav">
+            <a href="#">Home</a>
+            <a href="#">Category</a>
+            <a href="#">About Me</a>
+            <a href="#" class="nav-search">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <circle cx="11" cy="11" r="7" stroke="#111827" stroke-width="2"/>
+                    <line x1="16.65" y1="16.65" x2="21" y2="21" stroke="#111827" stroke-width="2"/>
+                </svg>
+                <span>Search</span>
+            </a>
+
+            <button class="btn coffee-btn">
+                <img src="images/coffee.png" alt="Coffee">
+                Buy Me A Coffee
+            </button>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-inner">
+        <div class="hero-text">
+            <h1>Hi, I’m Dasteen<br>Front End Dev</h1>
+            <p>
+                On this blog I share tips and tricks, frameworks,
+                projects, tutorials, etc. Make sure you subscribe
+                to get the latest updates.
+            </p>
+            <div class="subscribe">
+                <input type="email" placeholder="Enter your email here...">
+                <button class="btn">Subscribe</button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/Group.png" alt="Hero">
+        </div>
+    </div>
+</section>
+
+<section class="categories container">
+    <div class="section-header">
+        <h2>Browse The Category</h2>
+        <a href="#">See All Category →</a>
+    </div>
+
+    <!-- ДОДАНО -->
+    <div class="category-list">
+        <div class="category-card">
+            <img src="images/css.png" alt="CSS">
+            <span>CSS</span>
+        </div>
+
+        <div class="category-card">
+            <img src="images/js.png" alt="JavaScript">
+            <span>Javascript</span>
+        </div>
+
+        <div class="category-card active">
+            <img src="images/tailwind.png" alt="Tailwind">
+            <span>Tailwind</span>
+        </div>
+
+        <div class="category-card">
+            <img src="images/vue.png" alt="Vue JS">
+            <span>Vue JS</span>
+        </div>
+
+        <div class="category-card">
+            <img src="images/react.png" alt="React JS">
+            <span>React JS</span>
+        </div>
+    </div>
+</section>
+
+
+<!-- FEATURED -->
+<section class="articles container featured">
+    <div class="section-header">
+        <h2>Featured Article</h2>
+        <a href="#">See All Article →</a>
+    </div>
+
+    <div class="article-grid">
+        <div class="article-card">
+            <img src="images/article4.png">
+            <h3>Fundamental Of Javascript</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article1.png">
+            <h3>Grid CSS Make Your Life Easier</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article2.png">
+            <h3>Make Animated Light & Dark Mode Toggle With CSS</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article3.png">
+            <h3>Make Tic Tac Toe Games With React JS</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CSS -->
+<section class="articles container">
+    <div class="section-header">
+        <h2>CSS</h2>
+        <a href="#">See All Article →</a>
+    </div>
+
+    <div class="article-grid">
+        <div class="article-card">
+            <img src="images/article14.png">
+            <h3>Flexbox CSS : Everything You Need</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article1.png">
+            <h3>Grid CSS Make Your Life Easier</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article5.png">
+            <h3>3 Easy Way To Make Div Center</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article2.png">
+            <h3>Make Animated Light & Dark Mode</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- JS -->
+<section class="articles container">
+    <div class="section-header">
+        <h2>Javascript</h2>
+        <a href="#">See All Article →</a>
+    </div>
+
+    <div class="article-grid">
+        <div class="article-card">
+            <img src="images/article9.png">
+            <h3>Array In Javascript</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article4.png">
+            <h3>Fundamental Of Javascript</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article8.png">
+            <h3>7 Project With Javascript</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article7.png">
+            <h3>Make Simple Calculator</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- REACT -->
+<section class="articles container">
+    <div class="section-header">
+        <h2>React JS</h2>
+        <a href="#">See All Article →</a>
+    </div>
+
+    <div class="article-grid">
+        <div class="article-card">
+            <img src="images/article13.png">
+            <h3>First Month Of Learning React</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article12.png">
+            <h3>Build Markdown Editor</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article11.png">
+            <h3>Getting Started With React</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="images/article3.png">
+            <h3>Make Tic Tac Toe Game</h3>
+            <div class="article-meta">
+                <img src="images/avatar.png" class="avatar">
+                <div>
+                    <span class="author">Dasteen</span>
+                    <span class="date">Jan 10, 2022 · 3 Min Read</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="more-article">
+    <button class="btn">More Article</button>
+</div>
+
+<section class="newsletter">
+    <div class="newsletter-icon">
+        <img src="images/Icon.png" alt="Mailbox">
+    </div>
+    <h2>Subscribe For The Latest Updates</h2>
+    <p>Subscribe to newsletter and never miss the new post every week.</p>
+
+    <div class="subscribe-form">
+        <input type="email" placeholder="Enter your email here....">
+        <button class="btn-subscribe">Subscribe</button>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+            <h3 class="logo">Dasteen<span>.blog</span></h3>
+            <p>Digitalisasi by Dasteen Darmawan</p>
+
+            <div class="footer-socials">
+                <a href="#"><img src="images/medium.png" alt="Medium"></a>
+                <a href="#"><img src="images/twitter.png" alt="Twitter"></a>
+                <a href="#"><img src="images/instagram.png" alt="Instagram"></a>
+                <a href="#"><img src="images/linkedin.png" alt="LinkedIn"></a>
+            </div>
+        </div>
+
+        <!-- CATEGORY -->
+        <div>
+            <h4>Category</h4>
+            <ul>
+                <li>CSS</li>
+                <li>Javascript</li>
+                <li>Tailwind</li>
+                <li>React JS</li>
+                <li>More Category</li>
+            </ul>
+        </div>
+
+        <!-- ABOUT -->
+        <div>
+            <h4>About Me</h4>
+            <ul>
+                <li>About Me</li>
+                <li>Projects</li>
+                <li>Achievement</li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div>
+            <h4>Get In Touch</h4>
+            <p>+62-8XXX-XXX-XX</p>
+            <p>demo@gmail.com</p>
+        </div>
+
+        <!-- FOLLOW -->
+        <div>
+            <h4>Follow Us</h4>
+            <ul>
+                <li>Medium</li>
+                <li>Instagram</li>
+                <li>Twitter</li>
+                <li>Facebook</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="footer-copy">© 2025 Digitaldastin</p>
+</footer>
+
